@@ -45,6 +45,10 @@ Formulas, concepts, worked examples, constants and a simulation for every topic 
 
 ![Physics reference](screenshots/physics.png)
 
+Every simulation is easy to read in light mode too:
+
+![Projectile motion simulation in light mode](screenshots/simulation-light.png)
+
 ### 🧬 Periodic Table
 All 118 elements with atomic mass, electron configuration, block, valency and oxidation states — searchable, colour-coded and shareable (e.g. [Gold](https://lab.aflah.xyz/periodic-table?z=79)).
 
@@ -57,7 +61,7 @@ All 118 elements with atomic mass, electron configuration, block, valency and ox
 - **Chemical equation balancer** with an atom check
 
 ### 🎨 Experience
-Dark / light / system themes · global search (`Ctrl+K`) · simplified phone layouts · touch controls in the 3D labs · keyboard accessible · installable as an app, and pages you have opened keep working offline
+Dark / light / system themes · global search (`Ctrl+K`) · simplified phone layouts · touch controls in the 3D labs · keyboard accessible · installable as an app, and pages you have opened keep working offline · retries by itself if a page is slow to arrive
 
 <div align="center">
   <img src="screenshots/phone.png" alt="Science Lab on a phone" width="280" />
