@@ -3,11 +3,11 @@
 
 # Science Lab 🧪⚛️
 
-**A free, interactive STEM learning platform for physics and chemistry — right in your browser.**
+**A free, interactive physics and chemistry lab for students and teachers — right in your browser.**
 
 ### 🌐 [lab.aflah.xyz](https://lab.aflah.xyz)
 
-No installation · No account · Works on desktop and mobile
+No installation · No account · Works on desktop and mobile · Works offline
 
 </div>
 
@@ -16,6 +16,21 @@ No installation · No account · Works on desktop and mobile
 ![Science Lab home page](screenshots/home.png)
 
 ## ✨ What you can do
+
+### 💬 Ask the Lab — AI tutor
+Ask a physics or chemistry question in plain English and get a clear, step-by-step answer, with links to the matching lessons. It explains the method, not only the result, takes follow-up questions, and runs on free, open AI models. AI can make mistakes, so check important answers.
+
+![AI tutor answering a question about circuits](screenshots/ai-tutor.png)
+
+### 🧑‍🏫 For teachers
+- **[Worksheet Maker](https://lab.aflah.xyz/worksheet)** — printable worksheets for any lesson, with the answer key on a separate page
+- **Class quiz link** — one link gives every student the same questions
+
+![Worksheet Maker](screenshots/worksheet.png)
+
+### 🎓 For students
+- **[Practice quiz](https://lab.aflah.xyz/quiz)** — elements, physics and chemistry formulas, with explanations and best scores
+- **Test yourself** — a short quiz on the lesson you are reading
 
 ### 🎯 Physics Sandbox
 Real-time 3D physics — pendulums, springs, coupled oscillators, billiards, N-body gravity, projectile launcher and inclined plane — with live energy telemetry, charts and adjustable initial conditions. Plus 2D physics (Newton's cradle, ramps) and 36 interactive reference simulations with real units.
@@ -39,15 +54,20 @@ All 118 elements with atomic mass, electron configuration, block, valency and ox
 - **Scientific calculator** with physical constants and scientific notation
 - **Unit converter** for length, mass, energy, pressure, temperature and more
 - **Molar mass & moles calculator**, including hydrates like `CuSO4·5H2O`
+- **Chemical equation balancer** with an atom check
 
 ### 🎨 Experience
-Dark / light / system themes · global search (`Ctrl+K`) · simplified phone layouts · keyboard accessible
+Dark / light / system themes · global search (`Ctrl+K`) · simplified phone layouts · touch controls in the 3D labs · keyboard accessible · installable as an app, and pages you have opened keep working offline
+
+<div align="center">
+  <img src="screenshots/phone.png" alt="Science Lab on a phone" width="280" />
+</div>
 
 ---
 
 ## 🛠️ Built with
 
-React 18 · Vite 8 · Three.js / React Three Fiber · Cannon.js · Matter.js · Framer Motion · React Router 7
+React 18 · Vite 8 · Three.js / React Three Fiber · Cannon.js · Matter.js · Framer Motion · React Router 7 · Cloudflare Pages & Workers AI
 
 ---
 
