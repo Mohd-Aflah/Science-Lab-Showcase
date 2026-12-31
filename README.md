@@ -9,6 +9,8 @@
 
 No installation · No account · Works on desktop and mobile · Works offline
 
+This repository is a showcase. The source code is private.
+
 </div>
 
 ---
